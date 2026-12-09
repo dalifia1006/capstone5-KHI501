@@ -8,27 +8,27 @@
 4. Alfath Muhammad Yuhyinnufus — 20240306023
 
 ## Deskripsi
-Repository ini digunakan untuk mendokumentasikan dan mengembangkan proyek Capstone 5 kelompok KHI501, mulai dari pengelolaan kasus fiktif, coding klinis, pemetaan terminologi, audit, FHIR, aplikasi Mini-EMR, hingga pengujian dan dokumentasi hasil.
+Repository ini digunakan untuk pengerjaan Capstone 5 kelompok KHI501. Seluruh isi proyek dikembangkan berdasarkan panduan resmi Capstone, dokumen kasus fiktif dari dosen, dan arahan dosen pembimbing.
 
 ## Struktur Repository
-- `data/cases/`: berkas kasus fiktif dari dosen (sumber asli; tidak diubah).
-- `data/workbook/`: workbook coding dan pemetaan terminologi.
-- `audit/`: catatan audit dan validasi.
-- `docs/`: dokumentasi proyek.
-- `fhir/bundles/`: FHIR Bundle.
-- `fhir/validator/`: hasil validasi FHIR.
-- `logs/server/`: log aplikasi/server (hindari data pribadi).
-- `claims/`: artefak persiapan klaim.
-- `worklog/`: logbook pengerjaan kelompok.
-- `app/`: aplikasi Mini-EMR.
-- `tests/`: pengujian.
+- `data/cases/`: dokumen sumber 10 kasus fiktif dan register kasus.
+- `coding/`: hasil coding ICD-10, ICD-9-CM, SNOMED CT, LOINC, dan KFA.
+- `audit/`: audit coding, ringkasan, dan log audit.
+- `fhir/`: dokumentasi, FHIR Bundle per kasus, dan hasil validasi.
+- `app/`: source code dan screenshot aplikasi Mini-EMR.
+- `claims/`: template, data, dan validasi klaim.
+- `tests/`: skenario dan hasil pengujian.
+- `docs/`: dokumentasi metodologi, alur, desain sistem, dan laporan akhir.
+- `worklog/`: logbook dan catatan rapat.
+- `logs/server/`: dokumentasi log server.
 
-## Prinsip Pengelolaan Data
-1. Gunakan hanya data fiktif yang diberikan atau diizinkan dosen.
-2. Pertahankan salinan asli kasus; lakukan pengolahan pada salinan kerja.
-3. Jangan memasukkan identitas pasien nyata, kredensial, token, atau rahasia ke repository.
-4. Catat sumber dan status verifikasi setiap kode terminologi.
-5. Jangan mengarang Concept ID SNOMED CT, kode KFA, LOINC, atau kode klasifikasi.
+## Aturan Pengelolaan Data
+1. Dokumen kasus asli dari dosen disimpan tanpa perubahan.
+2. Jangan mengarang diagnosis, prosedur, hasil pemeriksaan, obat, atau kode terminologi.
+3. Setiap kode harus memiliki sumber rujukan dan status verifikasi.
+4. Data yang belum diperiksa diberi status PENDING.
+5. Jangan memasukkan data pasien nyata, password, token, atau informasi rahasia.
+6. FHIR Bundle dan data klaim hanya dinyatakan selesai setelah validasi.
 
-## Status
-Repository sedang dalam tahap persiapan. Isi dan deliverable akan ditambahkan bertahap sesuai panduan resmi Capstone 5 dan arahan dosen.
+## Status Proyek
+Struktur awal repository telah disiapkan. Pengisian data kasus dan hasil coding menunggu dokumen sumber resmi dari dosen.
