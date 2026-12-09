@@ -1,5 +1,23 @@
-# Laporan Validasi FHIR
 
-Status: BELUM DILAKUKAN
+# FHIR Validation Report
 
-Versi FHIR, validator yang digunakan, tanggal validasi, jumlah bundle yang diperiksa, error, warning, dan tindak lanjut akan dicatat setelah validasi nyata dilakukan.
+## 1. Informasi
+- FHIR Version:
+- Validator:
+- Tanggal validasi:
+
+## 2. Hasil
+- Bundle yang diperiksa:
+- Jumlah valid:
+- Jumlah tidak valid:
+- Jumlah error:
+- Jumlah warning:
+
+## 3. Temuan
+Tuliskan hasil pemeriksaan.
+
+## 4. Perbaikan
+Tuliskan perbaikan yang dilakukan.
+
+## 5. Kesimpulan
+Tuliskan kesimpulan validasi.
