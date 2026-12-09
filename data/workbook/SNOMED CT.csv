@@ -1,0 +1,125 @@
+case_id,element,source_text,code,display,extra,source_url,coded_by,checked_by,date,note
+A-01,Jenis kelamin,Laki-laki,248153007,Male (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Diagnosis,Pneumonia lobaris dextra,233604007,Pneumonia (disorder),disorder,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Confirm more specific lobar/right-sided child concept
+A-01,Diagnosis,DM tipe 2,44054006,Diabetes mellitus type 2 (disorder),disorder,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Uncontrolled status requires separate verification
+A-01,Keluhan utama,Batuk berdahak kuning kehijauan,28743005,Productive cough (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Uncontrolled status requires separate verification
+A-01,Temuan klinis,Demam,386661006,Fever (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Search exact concept
+A-01,Temuan klinis,Sesak napas,267036007,Dyspnea (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Search exact concept
+A-01,Temuan klinis,Nafsu makan berkurang,79890006,Loss of appetite (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Terapi ,N-asetilsistein 3 x 200 mg PO,387440002,Acetylcysteine (substance),substance,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Terapi ,O2 nasal kanul 3 lpm,371907003,Oxygen administration by nasal cannula (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Terapi ,Paracetamol 3 x 500 mg PO bila demam,322236009,Product containing precisely paracetamol 500 milligram/1 each conventional release oral tablet (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Terapi ,Ceftriaxone 2 x 1 g IV (5 hari),323990001,Product containing precisely ceftriaxone (as ceftriaxone sodium) 1 gram/1 vial powder for conventional release solution for injection (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Terapi ,Azitromisin 1 x 500 mg PO (3 hari),1145424008,Product containing precisely azithromycin 500 milligram/1 each conventional release oral tablet (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Terapi ,Metformin 2 x 500 mg PO,372567009,Metformin (substance),substance,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Terapi ,Glimepiride 1 x 2 mg PO,325259007,Product containing precisely glimepiride 2 milligram/1 each conventional release oral tablet (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Tindakan,Foto toraks PA,399208008,Plain X-ray of chest (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Tindakan,Nebulisasi,56251003,Nebulizer therapy (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Tindakan,pemasangan infus,14152002,Intravenous infusion (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-01,Tindakan,Pemeriksaan Lab Darah,609298005,Microscopic examination of blood specimen (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Jenis kelamin,Perempuan,248152002,Female (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Temuan klinis,Nyeri Dada,29857009,Chest pain (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Keluhan utama,Nyeri perut kanan bawah,301754002,Right lower quadrant pain of abdomen (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Uncontrolled status requires separate verification
+A-02,Diagnosis,Apendisitis akut,85189001,Acute appendicitis (disorder),disorder,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Verify acute/suppurative specificity
+A-02,Temuan klinis,Mual,422587007,Nausea (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Temuan klinis,Muntah,422400008,Vomiting (disorder),disorder,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026, 
+A-02,Temuan klinis,Demam Ringan,304213008,Low grade pyrexia (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Tindakan,Apendektomi laparoskopik,6025007,Laparoscopic appendectomy (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Tindakan,Biopsy appendix,32578005,Biopsy of appendix (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Tindakan,Lab darah,26604007,Complete blood count (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Tindakan,USG Abdomen,45036003,Ultrasonography of abdomen (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Terapi ,Ceftriaxone 1 x 2 g IV (profilaksis),1285386009,Product containing precisely ceftriaxone (as ceftriaxone sodium) 2 gram/1 vial powder for conventional release solution for infusion and/or injection (clinical drug),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Terapi ,Metronidazol 3 x 500 mg IV,784773009,Product containing precisely metronidazole 500 milligram/1 vial powder for conventional release solution for injection (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Terapi ,Ketorolac 3 x 30 mg IV,781956004,Product containing precisely ketorolac trometamol 30 milligram/1 milliliter conventional release solution for injection (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Terapi ,Ondansetron 3 x 4 mg IV,782032003,Product containing precisely ondansetron (as ondansetron hydrochloride) 2 milligram/1 milliliter conventional release solution for injection (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Terapi ,Ranitidin 2 x 50 mg IV.,782087002,Product containing precisely ranitidine (as ranitidine hydrochloride) 25 milligram/1 milliliter conventional release solution for injection (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Terapi ,Cefadroxil 2 x 500 mg PO,1148432004,Product containing precisely cefadroxil (as cefadroxil monohydrate) 500 milligram/1 each conventional release oral capsule (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-02,Terapi ,Asam mefenamat 3 x 500 mg PO,329803004,Product containing precisely mefenamic acid 500 milligram/1 each conventional release oral tablet (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Jenis kelamin,Perempuan,248152002,Female (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Diagnosis,Bekas sectio caesarea pada kehamilan,1381695001,Maternal disorder due to uterine scar from previous surgery during antenatal and/or intrapartum period (disorder),disorder,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Search exact obstetric concept
+A-03,Diagnosis,Anemia dalam kehamilan,156140005,Maternal anemia during antenatal and/or intrapartum and/or postpartum period (disorder),disorder,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Search exact pregnancy-related concept
+A-03,Temuan klinis,Kehamilan 39 minggu,80487005,Full term pregnancy from 39 weeks and zero days gestation up to 39 weeks and 6 days gestation (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Verify gestational age concept
+A-03,Temuan klinis,Riwayat sectio caesarea,161805006,Past pregnancy history of cesarean section (situation),situation,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Temuan klinis,lahir bayi tunggal hidup,169826009,Single live birth from singleton pregnancy (finding),finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Prosedur,Sectio caesarea,11466000,Cesarean section (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,Verify low cervical/segment specificity
+A-03,Prosedur,anestesi spinal,231249005,Local anesthetic intrathecal block (procedure),procedure,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Terapi ,Cefazolin 1 x 2 g IV,1287147004,Product containing precisely cefazolin (as cefazolin sodium) 2 gram/1 vial powder for conventional release solution for injection (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Terapi ,Ketorolac 3 x 30 mg IV,781956004,Product containing precisely ketorolac trometamol 30 milligram/1 milliliter conventional release solution for injection (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Terapi ,Asam traneksamat 3 x 500 mg IV,,,finding,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Terapi ,Sulfas ferosus 2 x 300 mg PO,404759005,Product containing precisely ferrous sulfate 300 milligram/1 each conventional release oral tablet (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-03,Terapi ,Vitamin C 1 x 100 mg PO,329316006,Product containing precisely ascorbic acid 100 milligram/1 each conventional release oral tablet (clinical drug),clinical drug,https://browser.ihtsdotools.org/,Isya,Sabrina,26-Nov-2026,
+A-04,Jenis kelamin,Laki-laki,248153007,,finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-04,Keluhan utama,Demam tinggi,426000000,Fever greater than 100.4 Fahrenheit (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Uncontrolled status requires separate verification
+A-04,Diagnosis,Demam berdarah dengue derajat II,409677009,"Dengue hemorrhagic fever, grade II (disorder)",disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Confirm severity-specific concept
+A-04,Temuan klinis,Petekie,423716004,Petechiae of skin (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Search exact concept
+A-04,Temuan klinis,Mimisan,249366005,Bleeding from nose (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Confirm semantic tag
+A-04,Temuan klinis,Nyeri Otot,68962001,Muscle pain (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-04,Temuan klinis,Mual,422587007,Nausea (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-04,Temuan klinis,Nyeri kepala,25064002,Headache (finding) ,finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-04,Tindakan,Pemasangan infus,1217436006,Insertion of arterial catheter into peripheral artery (procedure),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-04,Tindakan,Pemeriksaan laboratorium serial,26604007,Complete blood count (procedure),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-04,Tindakan,USG abdomen ,45036003,Ultrasonography of abdomen (procedure),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-05,Jenis kelamin,Laki-laki,248153007,Male (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-05,Diagnosis,Stroke iskemik/infark serebral,230690007,Cerebral infarction (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Verify lacunar/right internal capsule specificity
+A-05,Diagnosis,Hipertensi,38341003,"Hypertensive disorder, systemic arterial (disorder)",disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Candidate
+A-05,Diagnosis,Dislipidemia,370992007,Dyslipidemia (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Search exact concept
+A-05,Diagnosis,Anemia ringan,271737000,Anemia (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Severity may not have a distinct concept
+A-05,Keluham utama,Lemah anggota gerak kiri,278287000,Left hemiparesis (disorder),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Verify laterality
+A-05,Temuan klinis,Bicara pelo,8011004,Dysarthria (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Search exact concept
+A-05,Tindakan,CT scan kepala,383371000119108,Computed tomography of head without contrast (procedure),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-05,Tindakan,EKG,29303009,Electrocardiographic procedure (procedure),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-05,Tindakan,Fisioterapi ,91251008,Physical therapy procedure (regime/therapy),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-05,Tindakan,Lab darah,26604007,Complete blood count (procedure),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-06,Jenis kelamin,Perempuan,248152002,Female (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-06,Diagnosis,Gastroenteritis akut,69776003,Gastroenteritis (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Do not infer pathogen
+A-06,Diagnosis,Dehidrasi sedang,1601000119105,Dehydration (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Verify severity-specific child
+A-06,Temuan klinis,Diare,62315008,Diarrhea (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Search exact concept
+A-06,Temuan klinis,Muntah,422400008,Vomiting (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-06,Temuan klinis,Lemas,13791008,Asthenia (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-06,Temuan klinis,Bak berkurang,718403007,Decreased urine output (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-06,Temuan klinis,Demam ringan,386661006,Fever (finding),finding,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-06,Diagnosis/temuan,Hipokalemia (ditandai tidak perlu dikode dalam kasus),43339004,Hypokalemia (disorder),disorder,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,Only include if assignment requests all documented conditions
+A-06 ,Prosedur,pemasangan infus; rehidrasi,47451004,Administration of electrolytes (procedure),procedure,https://browser.ihtsdotools.org/,Alfath,Dinar,26-Nov-2026,
+A-07,Jenis kelamin,Perempuan,248152002,Female (finding),finding,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-07,Diagnosis,"Gagal jantung kongestif ec penyakit jantung hipertensi
+",5148006,Hypertensive heart disease with congestive heart failure (disorder),disorder,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,Verify chronic/acute and NYHA class specificity
+A-07,Diagnosis,Atrial fibrilasi,49436004,Atrial fibrillation (disorder),disorder,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,Candidate
+A-07,Diagnosis,Hipertensi,38341003,"Hypertensive disorder, systemic arterial (disorder)",disorder,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,Candidate
+A-07,Temuan klinis,Sesak nafas saat berbaring,62744007,Orthopnea (finding),finding,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-07,Temuan klinis,Edema tungkai bilateral,711384005,Peripheral edema (finding),finding,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,Verify laterality
+A-07,Prosedur,EKG,29303009,Electrocardiographic procedure (procedure),procedure,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-07,Prosedur,X-Ray (foto thorax),399208008,Plain X-ray of chest (procedure),procedure,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-07,Prosedur,Ekokardiografi,40701008,Echocardiography (procedure),procedure,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-07,Prosedur,Pemasangan kateter urin,410024004,Catheterization of urinary bladder (procedure),procedure,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-08,Jenis kelamin,Perempuan,248152002,Female (finding),Finding,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-08,Diagnosis,Fraktur tertutup radius distal kanan intra-artikular,17222009,Fracture of distal radius (disorder),disorder,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,Must verify laterality and intra-articular specificity
+A-08,Diagnosis,Fraktur prosesus stiloideus ulna kanan,41036008,Fracture of styloid process of ulna (disorder),disorder,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,Verify laterality
+A-08,Temuan klinis,"Deformitas ""dinner fork""",299033004,Deformity of hand (finding),finding,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-08,Penyebab luar,Jatuh terpeleset,217082002,Accidental fall (event),event,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-08,Temuan klinis,Nyeri pergelangan tangan kanan,56608008,Pain of wrist region (finding),finding,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-08,Prosedur,Anestesi umum,50697003,Administration of general anesthetic (procedure),procedure,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,
+A-08,Prosedur,ORIF radius distal,20701002,Open reduction of fracture with internal fixation (procedure),procedure,https://browser.ihtsdotools.org/,Dinar,Isya,26-Nov-2026,Verify exact site-specific procedure
+A-09,Jenis kelamin,Laki-laki,248153007,Male (finding),Finding,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,
+A-09,Diagnosis,Penyakit ginjal kronik stadium 5,433146000,Chronic kidney disease stage 5 (disorder),disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Verify exact concept and parent
+A-09,Diagnosis,Hipertensi,38341003,"Hypertensive disorder, systemic arterial (disorder)",disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Candidate
+A-09,Diagnosis,Anemia renal,691411000119101,Anemia in chronic kidney disease (disorder),disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Verify exact concept
+A-09,Diagnosis,Hiperkalemia,14140009,Hyperkalemia (disorder),disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Search exact concept
+A-09,Diagnosis,Edema paru,19242006,Pulmonary edema (disorder),disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Search exact concept
+A-09,Temuan klinis,Sesak napas,267036007,Dyspnea (finding),Finding,https://browser.ihtsdotools.org/,Sabrina,Alfath,,
+A-09,Temuan klinis,Lemas,84229001,Fatigue (finding),Finding,https://browser.ihtsdotools.org/,Sabrina,Alfath,,
+A-09,Prosedur,Hemodialisis,302497006,Hemodialysis (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Search exact concept
+A-09,Prosedur,Transfusi PRC,71493000,Transfusion of packed red blood cells (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Search exact concept
+A-09,Prosedur,Rontgen toraks,399208008,Plain X-ray of chest (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,,
+A-09,Prosedur,Pemeriksaan hemoglobin,302763003,Hemoglobin variant test (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,,
+A-10,Jenis kelamin,Perempuan,248152002,Female (finding),Finding,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,
+A-10,Diagnosis,Katarak senilis matur OD,849000,Age-related cataract (disorder),disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Verify mature/nuclear/cortical and right-eye specificity
+A-10,Diagnosis,Katarak senilis ,39450006,Senile cataract (disorder),disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,,
+A-10,Diagnosis,Hipertensi esensial,59621000,Essential hypertension (disorder),disorder,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Verify exact preferred term
+A-10,Temuan klinis,Penglihatan mata kanan kabur,111516008,Blurring of visual image (finding),Finding,https://browser.ihtsdotools.org/,Sabrina,Alfath,,
+A-10,Temuan klinis,Silau bila malam,246677007,Passive conjunctival congestion (finding),Finding,https://browser.ihtsdotools.org/,Sabrina,Alfath,,
+A-10,Prosedur,Fakoemulsifikasi,1345052008,Phacoemulsification (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Search exact concept
+A-10,Prosedur,Implantasi lensa intraokular,1255221007,Implantation of prosthetic intraocular lens into right eye (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,Search exact concept
+A-10,Prosedur,Anestesi topikal,386760001,Topical local anesthetic (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,
+A-10,Prosedur,Oftalmoskopi,53524009,Ophthalmoscopy (procedure),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,
+A-10,Prosedur,Biometri OD,251692002,Ocular axial length (observable entity),procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,
+A-10,Prosedur,Pemeriksaan gula darah sewaktu,33747003,"Glucose measurement, blood (procedure)",procedure,https://browser.ihtsdotools.org/,Sabrina,Alfath,26-Nov-2026,
