@@ -1,27 +1,25 @@
-# OS / editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-
-# Environment and secrets
+# Environment dan rahasia
 .env
 .env.*
 !.env.example
 *.pem
 *.key
 
-# Runtime output
-*.log
-logs/server/*
-!logs/server/README.md
+# Sistem operasi
+.DS_Store
+Thumbs.db
 
-# Temporary files
+# Editor
+.vscode/
+.idea/
+
+# Log dan file sementara
+*.log
 *.tmp
 *.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

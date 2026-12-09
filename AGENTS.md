@@ -1,19 +1,14 @@
-# Panduan kerja repository KHI501
+# Panduan Kerja Repository Capstone 5 – KHI501
 
 ## Tujuan
-Repository ini mendukung Capstone 5 – From Case to Claim kelompok KHI501.
+Repository ini digunakan untuk menyimpan 10 kasus fiktif dan berkas pendukung Capstone 5 kelompok KHI501.
 
-## Aturan kerja
-1. Ikuti panduan resmi Capstone dan instruksi dosen sebagai sumber utama.
-2. Jangan mengarang isi resume medis, diagnosis, prosedur, hasil pemeriksaan, obat, atau kode terminologi.
-3. Pertahankan file kasus asli dari dosen; jangan menimpa atau mengubah sumber asli.
-4. Tandai hasil yang belum diverifikasi sebagai PENDING, bukan seolah-olah sudah benar.
-5. Setiap kode ICD, SNOMED CT, LOINC, KFA, dan UCUM harus memiliki sumber/rujukan dan status verifikasi.
-6. Gunakan data fiktif yang diberikan untuk tugas; jangan memasukkan data pasien nyata atau rahasia.
-7. Catat perubahan penting di worklog dan audit trail.
-8. Jangan menyatakan FHIR Bundle atau klaim valid sebelum benar-benar divalidasi.
-9. Gunakan UTF-8 dan header CSV yang konsisten.
-10. Perubahan repository harus melalui commit dengan pesan yang menjelaskan pekerjaan.
-
-## Struktur
-Lihat README.md dan docs/workflow.md.
+## Aturan
+1. Ikuti instruksi dosen dan dokumen sumber resmi sebagai acuan utama.
+2. File `data/kasus/case01.md` sampai `case10.md` disediakan sebagai tempat memasukkan kasus oleh anggota kelompok.
+3. Jangan mengarang atau mengubah informasi klinis yang tidak tercantum dalam sumber.
+4. Tandai informasi yang belum tersedia dengan `Belum diisi` atau `PENDING`.
+5. Jangan memasukkan identitas pasien nyata, kata sandi, token, atau informasi rahasia.
+6. Jangan menaruh file rahasia atau file `.env` ke repository.
+7. Gunakan UTF-8 dan nama file yang konsisten.
+8. Setiap perubahan harus disimpan melalui commit dengan pesan yang jelas.
