@@ -1,25 +1,37 @@
-# Environment dan rahasia
+
+# File rahasia dan konfigurasi
 .env
 .env.*
 !.env.example
-*.pem
-*.key
 
-# Sistem operasi
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Folder lingkungan Python
+venv/
+.venv/
+env/
+
+# Dependensi Node.js
+node_modules/
+
+# Hasil build
+dist/
+build/
+
+# File sistem operasi
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Editor
+# Pengaturan editor
 .vscode/
 .idea/
 
-# Log dan file sementara
+# File log
 *.log
-*.tmp
-*.bak
 
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
+# File sementara
+*.tmp
+*.temp
